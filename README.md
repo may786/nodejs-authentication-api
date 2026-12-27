@@ -23,3 +23,15 @@ Registration returns an id and normalized email. Login returns a session token a
 Local educational demonstration, not production identity infrastructure. A production service needs TLS, secure client session storage, distributed rate limiting, email ownership verification, account recovery, MFA, operational monitoring and security review. Registration reveals whether an email is already present; use an enumeration-resistant recovery/registration design for public deployment. Five automated tests cover storage, expiry, revocation, abuse-control behavior and HTTP flow.
 
 AI-assisted original portfolio starter.
+
+## Continuous integration
+
+[![CI](https://github.com/may786/nodejs-authentication-api/actions/workflows/ci.yml/badge.svg)](https://github.com/may786/nodejs-authentication-api/actions/workflows/ci.yml)
+
+The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
+
+```sh
+npm test
+```
+
+A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
